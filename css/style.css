@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #333;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    background-color: #222; 
+    color: white;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); 
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    margin-right: 15px;
+    font-size: 16px;
+}
+
+.header a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 1200px; 
+    margin: 0 auto; 
+    background-color: #555; 
+    
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr; 
+    grid-template-rows: 170px auto; 
+    gap: 0; 
+    
+    grid-template-areas: 
+        "rocket planets rover"
+        "rocket text-main text-main";
+}
+
+.rocket-image {
+    grid-area: rocket;
+}
+.planets-image {
+    grid-area: planets;
+}
+.rover-image {
+    grid-area: rover;
+}
+
+.text-content {
+    grid-area: text-main;
+    padding: 20px; 
+    line-height: 1.6; 
+    font-size: 14px;
+    text-align: justify; 
+    
+    background-color: #666; 
+    color: white; 
+}
+
+.image-box {
+    overflow: hidden;
+    height: 100%; 
+}
+.image-box img {
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    display: block; 
+}
+
+.rocket-image {
+    grid-row: 1 / 3; 
+}
+
+
+.footer {
+    background-color: #222; 
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 12px;
+    width: 100%;
+    margin-top: 0; 
+}
